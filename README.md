@@ -1,4 +1,4 @@
-# kobo-mp3-packaging
+# kobo-audiobook-packaging
 
 Turns audiobooks into `.mp3z` files that a Kobo can play.
 
