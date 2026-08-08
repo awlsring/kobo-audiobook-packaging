@@ -1,0 +1,8 @@
+.DS_Store
+.direnv/
+output/
+*.mp3z
+
+# Keep the drop-box directory, but never the books people put in it.
+input/*
+!input/.gitkeep
